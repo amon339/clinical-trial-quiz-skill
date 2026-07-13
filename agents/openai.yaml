@@ -1,0 +1,4 @@
+interface:
+  display_name: "临床试验出题器"
+  short_description: "依据临床试验法规与资料生成可考试的题目、参考答案和逐题解析"
+  default_prompt: "使用 $clinical-trial-quiz 根据我提供的法规或资料生成一套考试题。"
